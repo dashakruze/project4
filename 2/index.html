@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Каталог путешествий</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header class="header">
+            <a href="#">
+            <img src="img/logo.jpg" class="logo" alt="Логотип">
+        </a>
+        <nav class="menu">
+            <a href="#tours">Туры</a>
+            <a href="#destination">Направления</a>
+            <a href="#comparison">Сравнение</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#booking">Бронирование</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <a href="#form" class="btn btn-primary">Подобрать тур</a>
+        </header>
+        <section class="banner">
+            <img src="img/banner.jpg" alt="Путешествия">
+            <div class="banner-text">
+                <h1>Откройте мир вместе с Darya Travel</h1>
+                <p>Ваше путешествие начинается здесь</p>
+                <a href="#tours" class="btn btn-primary">Смотреть туры</a>
+            </div>
+        </section>
+        <main class="catalog" id="tours">
+            <aside class="filters">
+                <h2>Фильтры</h2>
+                <label for="country">Направление</label>
+                <select id="country">
+                    <option>Все страны</option>
+                    <option>Италия</option>
+                    <option>Турция</option>
+                    <option>Япония</option>
+                    <option>Таиланд</option>
+                    <option>Мальдивы</option>
+                </select>
+                <label for="type">Тип отдыха</label>
+                <select id="type">
+                    <option>Все виды</option>
+                    <option>Пляжный</option>
+                    <option>Экскурсионный</option>
+                    <option>Горнолыжный</option>
+                </select>
+                <label for="duration">Длительность</label>
+                <select id="duration">
+                    <option>Любая</option>
+                    <option>3-5 дней</option>
+                    <option>7-10 дней</option>
+                    <option>14 дней</option>
+                </select>
+                <label for="budget">Бюджет</label>
+                <select id="budget">
+                    <option>Любой</option>
+                    <option>До 500 000 тг</option>
+                    <option>До 1 000 000 тг</option>
+                    <option>Свыше 1 000 000 тг</option>
+                </select>
+                <button type="button" class="btn btn-primary">Применить</button>
+            </aside>
+            <section class="tours">
+                <h2>Популярные туры</h2>
+                <div class="tour-grid">
+                    <article class="tour-card tour-large">
+                        <div class="tour-photo">
+                            <img src="img/italy.jpg" alt="Италия">
+                            <span class="tag">Хит</span>
+                        </div>
+                        <div class="tour-info">
+                            <h3>Путешествие по Италии
+                                <span class="rating">★ 4.9</span>
+                            </h3>
+                            <p>Рим, Венеция и Флоренция. Незабываемое путешествие по самым красивым городам Италии</p>
+                        <div class="tour-bottom">
+                            <strong>от 650 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article>
+                        <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/male.jpg" alt="Мальдивы">
+                            <span class="tag tag-sale">-20%</span>
+                        </div>
+                        <div class="tour-info">
+                            <h3>Отдых на Мальдивах
+                                <span class="rating">★ 5.0</span>
+                            </h3>
+                            <p>Белоснежные пляжи и виллы над океаном</p>
+                        <div class="tour-bottom">
+                            <strong>от 1 050 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/cappadokiya.jpg" alt="Турция">
+                        </div>
+                        <div class="tour-info">
+                            <h3>Солнечная Турция
+                                <span class="rating">★ 4.8</span>
+                            </h3>
+                            <p>Каппадокия - магия воздушных шаров</p>
+                            <div class="tour-bottom">
+                                <strong>от 355 000 тг</strong>
+                                <a href="#form" class="btn btn-small">Подробнее</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/japane.jpg" alt="Япония">
+                        </div>
+                        <div class="tour-info">
+                            <h3>Загадочная Япония
+                                <span class="rating">★ 4.9</span>
+                            </h3>
+                            <p>Токио, Киото, древние храмы, японская кухня и знакомство с удивительной культурой страны</p>
+                        <div class="tour-bottom">
+                            <strong>от 975 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/thailand.jpg" alt="Таиланд">
+                        </div>
+                        <div class="tour-info">
+                            <h3>Тропический Таиланд
+                                <span class="rating">★ 4.7</span>
+                            </h3>
+                            <p>Экзотические острова, теплое море и тропическая природа</p>
+                        <div class="tour-bottom">
+                            <strong>от 505 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/uae.jpg" alt="ОАЭ">
+                        </div>
+                        <div class="tour-info">
+                            <h3>Роскошный Дубай
+                                <span class="rating">★ 4.8</span>
+                            </h3>
+                            <p>Современная архитектура, лучшие отели, шопинг и сафари по пустыне</p>
+                        <div class="tour-bottom">
+                            <strong>от 399 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article> 
+                    <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/france.jpg" alt="Франция">
+                        </div>
+                        <div class="tour-info">
+                            <h3>Романтический Париж
+                                <span class="rating">★ 4.9</span>
+                            </h3>
+                            <p>Эйфелева башня, Лувр и прогулки по уютным французским улочкам</p>
+                        <div class="tour-bottom">
+                            <strong>от 700 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/montenegro.jpg" alt="Черногория">
+                        </div>
+                        <div class="tour-info">
+                            <h3>Жемчужина Адриатики
+                                <span class="rating">★ 4.8</span>
+                            </h3>
+                            <p>Горный пейзажи, старинные города и Адриатическое море</p>
+                        <div class="tour-bottom">
+                            <strong>от 555 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article>
+                    <article class="tour-card">
+                        <div class="tour-photo">
+                            <img src="img/switzerland.jpg" alt="ОАЭ">
+                        </div>
+                        <div class="tour-info">
+                            <h3>Швейцарские Альпы
+                                <span class="rating">★ 5.0</span>
+                            </h3>
+                            <p>Заснеженные вершины, горнолыжные курорты иживописные горные озера</p>
+                        <div class="tour-bottom">
+                            <strong>от 1 120 000 тг</strong>
+                            <a href="#form" class="btn btn-small">Подробнее</a>
+                        </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <section class="destination" id="destination">
+            <h2>Направление месяца</h2>
+            <div class="destination-photo">
+                <img src="img/maldives.jpg" alt="Мальдивы">
+                <div class="destination-text">
+                    <h3>Мальдивы</h3>
+                    <p>от 1 050 000</p>
+                    <a href="#form" class="btn btn-primary">Забронировать</a>
+                </div>
+            </div>
+        </section>
+        <section class="comparison" id="comparison">
+            <h2>Сравнение туров</h2>
+            <div class="table-wrapper">
+                <table class="tour-table">
+                    <thead>
+                        <tr>
+                            <th>Тур</th>
+                            <th>Длительность</th>
+                            <th>Питание</th>
+                            <th>Отель</th>
+                            <th>Тип отдыха</th>
+                            <th>Стоимость</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Италия</td>
+                            <td>7 ночей</td>
+                            <td>Завтрак</td>
+                            <td>4★</td>
+                            <td>Экскурсии</td>
+                            <td>650 000 тг</td>
+                        </tr>
+                        <tr>
+                            <td>Мальдивы</td>
+                            <td>7 ночей</td>
+                            <td>Завтрак</td>
+                            <td>5★</td>
+                            <td>Пляжный</td>
+                            <td>1 050 000 </td>
+                        </tr>
+                        <tr>
+                            <td>Турция</td>
+                            <td>7 ночей</td>
+                            <td>Все включено</td>
+                            <td>5★</td>
+                            <td>Пляжный</td>
+                            <td>355 000 </td>
+                        </tr>
+                        <tr>
+                            <td>Япония</td>
+                            <td>10 ночей</td>
+                            <td>Завтрак</td>
+                            <td>4★</td>
+                            <td>Экскурсии</td>
+                            <td>975 000тг </td>
+                        </tr>
+                        <tr>
+                            <td>Таиланд</td>
+                            <td>8 ночей</td>
+                            <td>Завтрак</td>
+                            <td>4★</td>
+                            <td>Пляжный</td>
+                            <td>505 000тг </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section class="gallery" id="gallery">
+            <h2>Галерея</h2>
+            <div class="gallery-grid">
+                <img src="img/italy.jpg" alt="Италия" class="gallery-large">
+                <img src="img/maldives.jpg" alt="Мальдивы">
+                <img src="img/cappadokiya.jpg" alt="Турция">
+                <img src="img/japane.jpg" alt="Япония">
+                <img src="img/thailand.jpg" alt="Таиланд">
+                <img src="img/uae.jpg" alt="ОАЭ" class="gallery-large">
+                <img src="img/france.jpg" alt="Франция">
+                <img src="img/montenegro.jpg" alt="Черногория">
+                
+            </div>
+        </section>
+        <section class="booking" id="booking">
+            <h2>Забронировать тур</h2>
+            <div class="booking-grid">
+                <div class="booking-step">
+                    <span class="step-number">1</span>
+                    <h3>Выберите тур</h3>
+                    <p>Найдите подходящее направление в каталоге</p>
+                </div>
+                <div class="booking-step">
+                    <span class="step-number">2</span>
+                    <h3>Оставьте заявку</h3>
+                    <p>Заполните форму подбора тура</p>
+                </div>
+                <div class="booking-step">
+                    <span class="step-number">3</span>
+                    <h3>Подтвердите тур</h3>
+                    <p>Согласуйте детали тура</p>
+                </div>
+                <div class="booking-step">
+                    <span class="step-number">4</span>
+                    <h3>Путешествуйте</h3>
+                    <p>Получите документы и вперед навстречу новым впечатлениям</p>
+                </div>
+            </div>
+        </section>
+        <section class="selection" id="form">
+            <h2>Подбор тура</h2>
+            <p>оставьте заявку, и мы свяжемся с вами</p>
+            <form class="tour-form">
+                <select name="country" required>
+                    <option value="">Направление</option>
+                    <option>Италия</option>
+                    <option>Мальдивы</option>
+                    <option>Турция</option>
+                    <option>Япония</option>
+                    <option>Таиланд</option>
+                    <option>ОАЭ</option>
+                    <option>Франция</option>
+                    <option>Черногория</option>
+                    <option>Швейцария</option>
+                </select>
+                <select name="duration" required>
+                    <option>Длительность</option>
+                    <option>3-5 ночей</option>
+                    <option>7-10 ночей</option>
+                    <option>10-14 ночей</option>
+                    <option>более 14 ночей</option>
+                </select>
+                <input type="text" name="name" placeholder="Ваше имя" required>
+                <input type="email" name="email" placeholder="Ваш email" required>
+                <textarea name="comment" placeholder="Комментарий"></textarea>
+                <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            </form>
+        </section>
+        <section class="reviews" id="reviews">
+            <h2>Отзывы туристов</h2>
+            <div class="reviews-grid">
+                <div class="review>">
+                    <h3>Анна</h3>
+                    <span class="stars">★★★★★</span>
+                    <p>Прекрасное путешествие по Италии. Все было отлично организовано</p>
+                </div>
+                <div class="review>">
+                    <h3>Павел</h3>
+                    <span class="stars">★★★★★</span>
+                    <p>Мальдивы превзошли все ожидания. Спасибо</p>
+                </div>
+                <div class="review>">
+                    <h3>Елена</h3>
+                    <span class="stars">★★★★★</span>
+                    <p>ПНезабываемая поездка по Японии</p>
+                </div>
+                <div class="review>">
+                    <h3>Иван</h3>
+                    <span class="stars">★★★★★</span>
+                    <p>Отличный сервис и прекрасная поездка в Дубай</p>
+                </div>
+            </div>
+        </section>
+        <footer class="footer" id="contacts">
+            <div class="footer-grid">
+                <div>
+                    <h3>Darya Travel</h3>
+                    <p>Открываем мир вместе с вами</p>
+                </div>
+                <div>
+                    <h3>Навигация</h3>
+                    <a href="#tours">Туры</a>
+                    <a href="#destination">Направление</a>
+                    <a href="#gallery">Галерея</a>
+                    <a href="#reviews">Отзывы</a>
+                </div>
+                <div>
+                    <h3>Контакты</h3>
+                    <p>Казахстан, Алматы</p>
+                    <p>info@example.com</p>
+                    <a href="#form">Оставить заявку</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy;2026 Darya Travel. Все права защищены
+            </div>
+        </footer>
+    </body>
+</html>
